@@ -1,8 +1,18 @@
 # NetSage AI — AI-Assisted Network Troubleshooting Assistant
 
-**Cisco AICTE Virtual Internship Program 2026 — Artificial Intelligence Track (Project 2)**
+**Cisco AICTE Virtual Internship Program 2026 — Artificial Intelligence Track**
 
 NetSage AI is a lightweight, human-in-the-loop diagnostic assistant designed for Cisco Packet Tracer lab troubleshooting scenarios. It combines deterministic pattern matching with Google Gemini structured reasoning and a mandatory human review gate before any remediation step is approved.
+
+---
+
+## Demo Video
+
+Watch the complete NetSage AI application demonstration:
+
+[**Watch NetSage AI Demo Video**](https://drive.google.com/file/d/1F1BBtnjd0bgPiherSJ9qrIo77tjqANxt/view?usp=sharing)
+
+The demonstration covers the application's workflow, network diagnosis, AI-generated insights, suggested corrective CLI commands, and human review process.
 
 ---
 
